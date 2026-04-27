@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynamic Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>Portfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <h1>Hello, I'm <span> Kaushal Kumar</span></h1>
+    <p>Full Stack Developer | MERN Stack | Problem Solver | Tech Enthusiast</p>
+    <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <img src="kaushal- img.jpeg" alt="Profile">
+        <div>
+            <h3>Who Am I?</h3>
+            <p>I am a passionate web developer focused on building modern and responsive websites using HTML, CSS, JavaScript, React, and Node.js.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+        <div class="skill">
+            HTML
+            <div class="bar"><div class="progress" style="width:95%"></div></div>
+        </div>
+        <div class="skill">
+            CSS
+            <div class="bar"><div class="progress" style="width:90%"></div></div>
+        </div>
+        <div class="skill">
+            JavaScript
+            <div class="bar"><div class="progress" style="width:85%"></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <h3>E-Commerce Website</h3>
+            <p>Responsive shopping website with cart functionality.</p>
+        </div>
+        <div class="project-card">
+            <h3>Task Manager</h3>
+            <p>Task management app with CRUD operations.</p>
+        </div>
+        <div class="project-card">
+            <h3>Weather App</h3>
+            <p>Live weather forecast using API integration.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <h2 class="section-title">Services</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Web Design</h3>
+            <p>Modern responsive website designs.</p>
+        </div>
+        <div class="service">
+            <h3>Frontend Dev</h3>
+            <p>Interactive UI with React/JS.</p>
+        </div>
+        <div class="service">
+            <h3>Backend Dev</h3>
+            <p>REST APIs with Node.js/Express.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Kaushal Kumar | All Rights Reserved
+</footer>
+
+<script>
+function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({
+        behavior:'smooth'
+    });
+}
+</script>
+
+</body>
+</html>
